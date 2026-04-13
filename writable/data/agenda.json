@@ -1,0 +1,37 @@
+[
+    {
+        "id": "sample-1",
+        "title": "Libur Idul Fitri 1447 H",
+        "start": "2026-03-19",
+        "end": "2026-03-24",
+        "description": "Libur nasional dan cuti bersama Idul Fitri.",
+        "color": "#ef4444",
+        "allDay": true
+    },
+    {
+        "id": "sample-2",
+        "title": "Ujian Tengah Semester (UTS)",
+        "start": "2026-04-20",
+        "end": "2026-04-25",
+        "description": "Pelaksanaan UTS Genap untuk semua mata pelajaran.",
+        "color": "#f59e0b",
+        "allDay": true
+    },
+    {
+        "id": "sample-3",
+        "title": "Classmeeting & Kompetisi Olahraga",
+        "start": "2026-06-15",
+        "end": "2026-06-18",
+        "description": "Kegiatan jeda semester dengan berbagai lomba antar kelas.",
+        "color": "#10b981",
+        "allDay": true
+    },
+    {
+        "id": "sample-4",
+        "title": "Pembagian Raport Genap",
+        "start": "2026-06-26",
+        "description": "Pengambilan hasil belajar semester genap oleh orang tua siswa.",
+        "color": "#6366f1",
+        "allDay": true
+    }
+]
